@@ -30,20 +30,6 @@ Built with **SvelteKit** and **PocketBase**, styled using **WebAwesome** web com
 
 ---
 
-## 🚀 Tech Stack
-
-| Layer | Technology | Description |
-| :--- | :--- | :--- |
-| **Framework** | [SvelteKit 2](https://kit.svelte.dev/) / [Svelte 5](https://svelte.dev/) | Application framework with SSR |
-| **Backend / DB** | [PocketBase](https://pocketbase.io/) | SQLite backend & Admin dashboard |
-| **UI Components** | [WebAwesome](https://webawesome.com/) | Standardized, accessible Web Components |
-| **Styling** | Modular Vanilla CSS | CSS tokens, reset, elements, and layout utilities |
-| **Package Manager** | [PNPM](https://pnpm.io/) | Package manager |
-| **Containerization** | [Docker](https://www.docker.com/) & Docker Compose | Service orchestration |
-| **Deployment** | [Coolify](https://coolify.io/) | Self-hosted PaaS deployment target |
-
----
-
 ## 📖 Development & Getting Started
 
 Looking to run this project locally or understand the coding conventions?
