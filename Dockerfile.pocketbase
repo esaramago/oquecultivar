@@ -1,3 +1,6 @@
 FROM ghcr.io/muchobien/pocketbase:latest
 
+# Pull patched Alpine packages (openssl, zlib, busybox) into the base image.
+RUN apk upgrade --no-cache
+
 COPY pb_migrations /pb_migrations
