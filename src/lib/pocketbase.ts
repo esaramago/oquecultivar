@@ -5,6 +5,14 @@ export const POCKETBASE_URL = import.meta.env.VITE_POCKETBASE_URL || 'http://127
 
 export const pb = new PocketBase(POCKETBASE_URL)
 
+// PocketBase rejects the whole request (even public collections) when a stale token is sent.
+if (!pb.authStore.isValid) pb.authStore.clear()
+
+pb.afterSend = (response, data) => {
+	if (response.status === 401) pb.authStore.clear()
+	return data
+}
+
 export const currentUser = writable(pb.authStore.record)
 
 pb.authStore.onChange((_token, model) => {
